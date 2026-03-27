@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+       <div 
+            class="container bg-red-300 mx-auto p-4 my-4 text-red-900 border-red-600 border-2"
+        >
+            <p>O texto do container</p>
+       </div>
+       <!-- Exercício 01
+        Criar um container de cor de fundo verde, que ao atingir > de 768, o fundo dev ficar azul
+       -->
+
+       <div 
+            class="container bg-green-500 mx-auto p-4 my-4 md:bg-blue-500 ">
+            <p>Container responsivo</p>
+       </div>
+
+       <!-- border-box & border-content-->
+
+       <div class="container bg-yellow-300 mx-auto p-10 m-4 border-2 border-yellow-600 box-border"
+       >
+        <p>Border Box</p>
+       </div>
+
+       <div class="container bg-purple-300 mx-auto p-10 m-4 border-2 border-purple-600 box-content"
+       >
+        <p>Border Content</p>
+       </div>
+
+       <!-- Display -->
+        <div class="container p-10 mx-auto border-2 border-gray-600 my-4">
+            <div class="bg-blue-400 inline-block">Elemento de bloco</div>
+            <div class="bg-blue-400 inline-block">Elemento de bloco</div>
+            <div class="bg-green-400 hidden">Elemento de bloco</div>
+        </div>
+
+        <!-- Floar & Clear-->
+         <div class ="container p-10 mx-auto border-2 border-gray-600 my-4">
+            <div class="bg-green-400 float-right">Float float-right</div>
+            <div class="bg-red-400 float-left">Float Left</div>
+            <div class="clearfix"></div>
+            <div class="bg-yellow-300">Normal</div>
+            <div class="bg-yellow-300">Normal</div>
+         </div>
+
+         <!-- Overflow-->
+          <div class="container p-2 h-16 mx-auto border-2 border-gray-600 my-4 overflow-hidden">
+            <p>Texto que ultrapassa o limite do container - hidden</p>
+            <p>Texto que ultrapassa o limite do container</p>
+            <p>Texto que ultrapassa o limite do container</p>
+            <p>Texto que ultrapassa o limite do container</p>
+          </div>
+
+          <!-- overflow horizontal-->
+           <div
+           class="container mx-auto p-2 my-4 h-16 border-2 border-gray-600 overflow-x-auto"
+           >
+            <p>
+                aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            </p>
+           </div>
+
+           <!--Posições-->
+           <div></div>
+</body>
+</html>
